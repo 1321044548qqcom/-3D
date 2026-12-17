@@ -20,7 +20,8 @@ jobs:
         distribution: 'temurin'
         cache: gradle
     - uses: actions/setup-node@v4
-node-version: '24'
+      with:
+        node-version: '24'
     - name: Grant execute permission for gradlew
       run: chmod +x gradlew
     - name: Build with Gradle
